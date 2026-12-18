@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061421">
+  <meta name="description" content="AquaGuard: The Autonomous AI Rescue Craft — Graduation Project Discussion">
+  <title>AquaGuard | Graduation Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#slide-1"><span class="brand-mark">A</span><span>AQUA<span>GUARD</span></span></a>
+    <div class="topbar-actions">
+      <span class="presentation-label"><i></i> GRADUATION PROJECT DISCUSSION</span>
+      <button class="icon-btn" id="notesBtn" type="button" aria-label="Toggle presenter notes" title="Presenter notes (N)">NOTES</button>
+      <button class="icon-btn fullscreen-btn" id="fullscreenBtn" type="button" aria-label="Toggle fullscreen" title="Fullscreen (F)">⛶</button>
+    </div>
+  </header>
+
+  <main id="presentation">
+    <!-- SLIDE 1: OPENING VIDEO + PROJECT TITLE -->
+    <section class="slide opening active" id="slide-1" data-title="AquaGuard">
+      <div class="opening-copy">
+        <p class="eyebrow"><span></span> AUTONOMOUS AI RESCUE CRAFT</p>
+        <div class="opening-title">Aqua<span>Guard</span></div>
+        <h1>The Autonomous<br>AI Rescue Craft</h1>
+        <p class="opening-description">An AI-driven, semi-submersible rescue boat designed to help save lives through intelligent detection and rapid physical assistance.</p>
+        <div class="opening-line"><b>GRADUATION PROJECT</b><i></i><b>2026</b></div>
+      </div>
+      <div class="opening-media media-slot">
+        <div class="media-topline"><span>01 / INTRODUCTION FILM</span><span class="slot-status">LIVE ANIMATION</span></div>
+        <img
+    src="assets/videos/AquaGuard Ocean Rescue Animation.gif"
+    alt="AquaGuard Ocean Rescue Animation"
+    class="intro-animation"
+>
+        
+      </div>
+      <div class="opening-bottom"><span>INTELLIGENCE · MOBILITY · RESCUE</span><span>PRESS → TO START</span></div>
+      <aside class="presenter-notes"><b>INTRODUCTION</b><p>Start the presentation with the 3D animation. Let the video play before moving to the project introduction.</p></aside>
+    </section>
+
+    <!-- SLIDE 2: TITLE & INTRODUCTION -->
+    <section class="slide" id="slide-2" data-title="Introduction">
+      <div class="slide-head"><span class="eyebrow">01 / INTRODUCTION</span><span class="chapter">THE PROJECT</span></div>
+      <div class="intro-layout">
+        <div class="intro-copy">
+          <p class="overline">One of the leading causes of death</p>
+          <h2 class="project-wordmark">The Global Drowning<span>Crisis</span></h2>
+          <br>
+          <!--<h3>The Global Drowning Crisis</h3>-->
+          <p class="lead">
+            Drowning is one of the leading causes of accidental death worldwide. The World Health Organization reports that more than 300,000 people died from drowning in 2021
+          </p>
+          <div class="tag-row"><span>EDGE AI</span><span>COMPUTER VISION</span><span>AUTONOMOUS RESCUE</span></div>
+        </div>
+        <div class="visual-placeholder boat-photo-slot">
+          <img src="assets/images/slide-2image.jpeg" alt="WHO reference">
+          <div class="placeholder-caption"></div>
+        </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>Good morning/afternoon. Every year, over 300,000 people lose their lives to drowning. Today, we are presenting AquaGuard—an AI-driven, semi-submersible rescue boat designed to reach victims in seconds, not minutes.</p></aside>
+    </section>
+
+    <!-- SLIDE 3: THE PROBLEM -->
+    <section class="slide" id="slide-3" data-title="The Problem">
+      <div class="slide-head"><span class="eyebrow"></span><span class="chapter">WHY CHANGE IS NEEDED</span></div>
+      <div class="section-title">
+        <p class="overline">THE LIMITATIONS OF TRADITIONAL RESCUE</p>
+        <h2>When every second<br><span>matters.</span></h2>
+        <p class="lead">Traditional lifeguarding faces human and environmental limitations — and detection alone is not enough.</p>
+      </div>
+      <div class="problem-layout">
+        <div class="problem-points">
+          <article class="content-card"><span class="card-number">01</span><div><h3>Human fatigue</h3><p>Lifeguards cannot maintain perfect visual monitoring at every moment.</p></div></article>
+          <article class="content-card"><span class="card-number">02</span><div><h3>Glare & limited visibility</h3><p>Sunlight, waves and submersion can make a person difficult to see.</p></div></article>
+          <article class="content-card"><span class="card-number">03</span><div><h3>No physical reach</h3><p>Static shore cameras may detect an incident, but cannot reach the victim.</p></div></article>
+        </div>
+        <div class="visual-placeholder problem-visual">
+       <img src="assets/images/slide-3imagelifeguard.jpeg" alt="Drowning statistics">
+     </div>
+
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>Traditional lifeguarding relies entirely on human vision. Lifeguards get fatigued, glare blinds them, and they can't see below the surface. When a victim submerges, it stops being a rescue and becomes a recovery mission. Static shore cameras were an improvement, but they can't physically reach the victim. We needed something faster.</p></aside>
+    </section>
+
+    <!-- SLIDE 4: THE SOLUTION -->
+    <section class="slide" id="slide-4" data-title="The Solution">
+      <div class="slide-head"><span class="eyebrow">03 / THE SOLUTION</span><span class="chapter">MEET AQUAGUARD</span></div>
+      <div class="solution-layout">
+        <div class="solution-copy">
+          <p class="overline">A PHYSICAL LIFELINE</p>
+          <h2>Introducing<br><span>AquaGuard.</span></h2>
+          <p class="lead">An autonomous boat that patrols the swimming zone and moves toward a person in distress.</p>
+          <ul class="feature-list">
+            <li><i>✓</i> Autonomously patrols the swimming zone</li>
+            <li><i>✓</i> Reacts to a detected emergency</li>
+            <li><i>✓</i> Moves toward the victim</li>
+            <li><i>✓</i> Provides a flotation point until help arrives</li>
+          </ul>
+        </div>
+        <div class="visual-placeholder diagram-slot">
+       <img src="assets/images/slide-4imageboat.jpeg" alt="AquaGuard Boat Exterior Diagram">
+     </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>This is why we built AquaGuard. It is an autonomous boat that patrols the water inside the swimming zone. It doesn’t wait for a human to react; it reacts instantly. It is a physical lifeline that reaches the victim in seconds, allowing them to grab onto the hull and stay afloat while the human lifeguard is on their way.</p></aside>
+    </section>
+
+    <!-- SLIDE 5: EDGE AI -->
+    <section class="slide" id="slide-5" data-title="Edge AI & Computer Vision">
+      <div class="slide-head"><span class="eyebrow">04 / THE BRAIN</span><span class="chapter">EDGE AI & COMPUTER VISION</span></div>
+      <div class="section-title compact">
+        <p class="overline">ON-BOARD INTELLIGENCE</p>
+        <h2>The brain behind<br><span>AquaGuard.</span></h2>
+        <p class="lead">Real-time visual processing directly on the boat — without depending on an internet connection.</p>
+      </div>
+      <div class="brain-layout">
+        <div class="visual-placeholder ai-screenshot-slot">
+        <img src="assets/images/your-image.png" alt="YOLOv8n Detection Screenshot">
+        </div>
+        <div class="brain-details">
+          <div class="spec-line"><span>PROCESSING UNIT</span><b>Raspberry Pi</b></div>
+          <div class="spec-line"><span>DETECTION MODEL</span><b>YOLOv8n</b></div>
+          <p class="mini-label">THREE CLASSIFICATION STATES</p>
+          <div class="state-row"><i class="state-dot normal"></i><span>Normal swimmer</span></div>
+          <div class="state-row"><i class="state-dot warning"></i><span>Active drowning</span></div>
+          <div class="state-row"><i class="state-dot danger"></i><span>Unresponsive body</span></div>
+          <p class="small-note">Local inference enables real-time processing without requiring an internet connection.</p>
+        </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>What makes AquaGuard smart is its onboard Edge AI. Using a Raspberry Pi and the YOLOv8n model, it processes video in real-time without needing an internet connection. It classifies people into three states: normal swimmer, active drowning, and unresponsive body.</p></aside>
+    </section>
+
+    <!-- SLIDE 6: AI VIDEO DEMONSTRATIONS -->
+    <section class="slide" id="slide-6" data-title="AI in Action">
+      <div class="slide-head"><span class="eyebrow">05 / AI IN ACTION</span><span class="chapter">LIVE DEMONSTRATION</span></div>
+      <div class="section-title compact">
+        <p class="overline">SEE HOW THE MODEL RESPONDS</p>
+        <h2>AI <span>in action.</span></h2>
+        <p class="lead">Two real demonstration videos from our AI model.</p>
+      </div>
+      <div class="demo-grid">
+        <article class="demo-card">
+          <div class="demo-video media-slot">
+            <video controls playsinline preload="metadata"><source src="assets/videos/normal-swimmer.mp4" type="video/mp4"></video>
+            <div class="media-placeholder"><div class="play-icon">▶</div><strong>VIDEO 01</strong><small>Add normal-swimmer.mp4 to assets/videos/</small></div>
+          </div>
+          <div class="demo-caption"><span class="state-pill safe">NORMAL SWIMMER</span><h3>Normal swimming detection</h3></div>
+        </article>
+        <article class="demo-card">
+          <div class="demo-video media-slot">
+            <video controls playsinline preload="metadata"><source src="assets/videos/distress-detection.mp4" type="video/mp4"></video>
+            <div class="media-placeholder"><div class="play-icon">▶</div><strong>VIDEO 02</strong><small>Add distress-detection.mp4 to assets/videos/</small></div>
+          </div>
+          <div class="demo-caption"><span class="state-pill danger">DISTRESS DETECTION</span><h3>Drowning posture & alert</h3></div>
+        </article>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>Let me show you exactly how the system sees the world. In this first video, the AI successfully tracks a normal swimmer. But in the second video, watch what happens when the pose estimation detects the vertical, erratic posture of a person in distress. The system instantly flags it as a drowning event, confirming it in under 5 seconds.</p></aside>
+    </section>
+
+    <!-- SLIDE 7: CONTROLLED HALF-DIVE -->
+    <section class="slide" id="slide-7" data-title="Controlled Half-Dive">
+      <div class="slide-head"><span class="eyebrow">06 / UNIQUE FEATURE</span><span class="chapter">CONTROLLED HALF-DIVE</span></div>
+      <div class="dive-layout">
+        <div class="dive-copy">
+          <p class="overline">WHEN THE VICTIM SUBMERGES</p>
+          <h2>The controlled<br><span>half-dive.</span></h2>
+          <p class="lead">A ballast tank system allows the boat to perform a controlled partial dive while keeping its camera and flashlight directed toward the victim.</p>
+          <div class="mechanism">
+            <article><b>01</b><div><h3>Dive</h3><p>A water pump fills the ballast tank.</p></div></article>
+            <article><b>02</b><div><h3>Observe</h3><p>The camera and flashlight remain directed toward the victim.</p></div></article>
+            <article><b>03</b><div><h3>Surface</h3><p>A solenoid valve opens to let the water drain out.</p></div></article>
+          </div>
+        </div>
+        <div class="visual-placeholder cross-section-slot">
+      <img src="assets/images/slide7imageboy.jpeg" alt="AquaGuard Underwater Cross-Section">
+     </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>Here is what sets us apart. Drowning victims sink. If the victim submerges, our boat doesn't lose sight of them. We designed a ballast tank system. To dive, a water pump fills the tank. To surface, a solenoid valve opens to let the water drain out. The boat performs a controlled half-dive, keeping its camera and flashlight on the victim underwater.</p></aside>
+    </section>
+
+    <!-- SLIDE 8: HARDWARE & SAFETY -->
+    <section class="slide" id="slide-8" data-title="Hardware & Safety">
+      <div class="slide-head"><span class="eyebrow">07 / HARDWARE & SAFETY</span><span class="chapter">THE ENGINEERING</span></div>
+      <div class="section-title compact">
+        <p class="overline">BUILT FOR CONTROL & RELIABILITY</p>
+        <h2>Hardware <span>& safety.</span></h2>
+        <p class="lead">The electronic components work together to control movement, the ballast system and hardware protection.</p>
+      </div>
+      <div class="hardware-layout">
+        <div class="component-list">
+          <div class="component"><span>01</span><div><b>Arduino Uno</b><small>Main hardware controller</small></div></div>
+          <div class="component"><span>02</span><div><b>Relay Board</b><small>Power switching</small></div></div>
+          <div class="component"><span>03</span><div><b>BTS7960 Motor Drivers</b><small>Dual motor control</small></div></div>
+          <div class="component"><span>04</span><div><b>Pressure Switches</b><small>Physical safety mechanism</small></div></div>
+        </div>
+        <div class="visual-placeholder hardware-diagram-slot">
+       <img src="assets/images/slide-8image.jpeg" alt="AquaGuard Hardware Block Diagram">
+      </div>
+      </div>
+      <div class="failsafe"><span>!</span><div><b>HARDWARE FAIL-SAFE</b><p>If the tank is full, the pressure switch physically cuts power to the pump through the relay circuit — preventing overflow without relying on code.</p></div></div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>We didn't just build software; we built a robust hardware system. The boat uses dual motors for tank steering and an Arduino Uno as the hardware controller. To ensure safety, we built a hardware fail-safe using a physical pressure switch wired in series with the relay. If the tank is full, the switch physically cuts the power to the pump—preventing overflow without relying on code.</p></aside>
+    </section>
+
+    <!-- SLIDE 9: ALERT & COMMUNICATION -->
+    <section class="slide" id="slide-9" data-title="Alert System">
+      <div class="slide-head"><span class="eyebrow">08 / ALERT SYSTEM</span><span class="chapter">LONG-RANGE COMMUNICATION</span></div>
+      <div class="communication-layout">
+        <div class="communication-copy">
+          <p class="overline">CONNECTED WHEN IT MATTERS</p>
+          <h2>The alert<br><span>system.</span></h2>
+          <p class="lead">LoRa sends the rescue alert and GPS location from the boat to the lifeguard station — without relying on Wi-Fi or cellular service.</p>
+          <div class="communication-tags"><span>LoRa</span><span>GPS COORDINATES</span><span>VICTIM STATUS</span></div>
+        </div>
+        <div class="visual-placeholder map-slot">
+        <img src="assets/images/slide-9-LoRa.jpeg" alt="AquaGuard LoRa Communication Diagram">
+       </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>Once a drowning event is confirmed, the boat immediately transmits an alert. Because remote beaches often lack Wi-Fi or cellular service, we use LoRa—a long-range radio frequency. This ensures the boat can transmit the exact GPS coordinates and the victim's status to the lifeguard station, entirely off-grid.</p></aside>
+    </section>
+
+    <!-- SLIDE 10: LIFEGUARD INTERFACE -->
+    <section class="slide" id="slide-10" data-title="Lifeguard Interface">
+      <div class="slide-head"><span class="eyebrow">09 / LIFEGUARD INTERFACE</span><span class="chapter">USER EXPERIENCE</span></div>
+      <div class="interface-layout">
+        <div class="interface-copy">
+          <p class="overline">FROM ALERT TO ACTION</p>
+          <h2>The lifeguard<br><span>interface.</span></h2>
+          <p class="lead">A simple station interface displays the incoming alert, visual alarm and the victim's exact GPS coordinates.</p>
+          <ul class="feature-list">
+            <li><i>✓</i> Clear visual alarm</li>
+            <li><i>✓</i> Exact GPS coordinates</li>
+            <li><i>✓</i> Simple, user-friendly layout</li>
+            <li><i>✓</i> Helps lifeguards locate the incident</li>
+          </ul>
+        </div>
+        <div class="visual-placeholder interface-slot">
+       <img src="assets/images/" alt="AquaGuard Lifeguard Interface">
+      </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>But the technology doesn't stop there. We designed a simple, user-friendly interface for the lifeguard station. It requires zero technical setup. The moment an alert comes in, the screen flashes a clear visual alarm and displays the exact GPS coordinates on a map. The lifeguard simply grabs their gear and goes exactly where the boat is.</p></aside>
+    </section>
+
+    <!-- SLIDE 11: CONCLUSION -->
+    <section class="slide conclusion" id="slide-11" data-title="Conclusion">
+      <div class="slide-head"><span class="eyebrow">10 / CONCLUSION & IMPACT</span><span class="chapter">THE FUTURE OF WATER RESCUE</span></div>
+      <div class="conclusion-layout">
+        <div class="conclusion-copy">
+          <p class="overline">A NEW GENERATION OF RESCUE SUPPORT</p>
+          <h2>Aqua<span>Guard.</span></h2>
+          <h3>AquaGuard is not just a robot</h3>
+          <p class="lead">it is an affordable, tireless guardian. By combining Edge AI with a physical rescue craft and a simple lifeguard interface, we drastically reduce response times, assist lifeguards, and provide closure to families.</p>
+          <div class="impact-words"><span>AFFORDABLE</span><i></i><span>AUTONOMOUS</span><i></i><span>LIFE-SAVING</span></div>
+          <div class="thank-you">THANK YOU <span>·</span></div>
+        </div>
+        <div class="conclusion-image-card">
+        <img src="assets/images/conclusion-image.jpeg" alt="AquaGuard">
+   </div>
+      </div>
+      <aside class="presenter-notes"><b>WHAT YOU SAY</b><p>AquaGuard is not just a robot; it is an affordable, tireless guardian. By combining Edge AI with a physical rescue craft and a simple lifeguard interface, we drastically reduce response times, assist lifeguards, and provide closure to families. Thank you. We are ready for your questions.</p></aside>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <div class="progress-area">
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-meta"><span id="slideName">AQUAGUARD</span><span><b id="currentSlide">01</b> / <span id="totalSlides">11</span></span></div>
+    </div>
+    <div class="control-buttons">
+      <button class="nav-btn" id="prevBtn" type="button" aria-label="Previous slide">←</button>
+      <button class="nav-btn next" id="nextBtn" type="button" aria-label="Next slide">→</button>
+    </div>
+  </footer>
+  <div class="keyboard-help"><kbd>←</kbd> <kbd>→</kbd> NAVIGATE <span>·</span> <kbd>F</kbd> FULLSCREEN <span>·</span> <kbd>N</kbd> NOTES</div>
+  <script src="script.js"></script>
+</body>
+</html>
